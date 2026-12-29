@@ -1,0 +1,69 @@
+{
+  "audited": {
+    "SEME.MI": {
+      "sha256": "2d120b59442e52dbd70d4ce1e1f4516703b2a252fa131d769844c87815fb5f75",
+      "rows": 1277,
+      "last_date": "2026-12-28",
+      "repaired_bars": 141,
+      "median_last20_value_proxy": 1605837.266
+    },
+    "XAIX.MI": {
+      "sha256": "958c73192e733dca352101421f21462fe4b12791ad68ef62ddc7576597d22023",
+      "rows": 1425,
+      "last_date": "2026-12-28",
+      "repaired_bars": 279,
+      "median_last20_value_proxy": 1180141.56
+    },
+    "TNOW.MI": {
+      "sha256": "d0c9c89c7e7ec48537feb94837a8e55d97d94e7e8efbb8196df837b7cf6d55f4",
+      "rows": 2281,
+      "last_date": "2026-12-28",
+      "repaired_bars": 190,
+      "median_last20_value_proxy": 256389.91999999998
+    },
+    "SWDA.MI": {
+      "sha256": "6e8881bbe689e03ee033d693530fb725010f08832cac2f608bef682d0c4d425a",
+      "rows": 2279,
+      "last_date": "2026-12-28",
+      "repaired_bars": 3,
+      "median_last20_value_proxy": 10472849.76
+    },
+    "AGGH.MI": {
+      "sha256": "6d11ae305057aa043243099b90ea61842aed54e3441d4012cc17b300a0a462b2",
+      "rows": 1915,
+      "last_date": "2026-12-28",
+      "repaired_bars": 48,
+      "median_last20_value_proxy": 974709.4005
+    },
+    "IEAA.MI": {
+      "sha256": "2c9a1466cfc1445dd525c51fb30136bd6db51ca45f044598d765e26f5d69705d",
+      "rows": 701,
+      "last_date": "2026-12-28",
+      "repaired_bars": 32,
+      "median_last20_value_proxy": 775919.998
+    },
+    "AASI.MI": {
+      "sha256": "d89dfca4797cac0eced50d8f58f3597f8525197b8d0532c222ad89489b8492a0",
+      "rows": 2222,
+      "last_date": "2026-12-28",
+      "repaired_bars": 461,
+      "median_last20_value_proxy": 249712.2
+    },
+    "RS2K.MI": {
+      "sha256": "f59f7e1d6146f92f67ce559aabb5ac3c5c837c55771a8565425bcd3c8b55cbcc",
+      "rows": 2222,
+      "last_date": "2026-12-28",
+      "repaired_bars": 265,
+      "median_last20_value_proxy": 49305.600000000006
+    },
+    "VCEU.MI": {
+      "sha256": "4e95dfe9149c0942c34b8971a1f25800cdd4d7c882aeafc71e59c97a1c7c49d0",
+      "rows": 2204,
+      "last_date": "2026-12-28",
+      "repaired_bars": 702,
+      "median_last20_value_proxy": 24031.025
+    }
+  },
+  "excluded": {},
+  "source_session": "2026-12-28"
+}

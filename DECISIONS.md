@@ -115,3 +115,7 @@ Le idee breakout, pullback e acquisto sui minimi di un canale discendente sono i
 - metriche di rischio e confronto con benchmark;
 - test di sensibilità dei parametri;
 - evidenza che il risultato non dipenda da pochi trade o da un singolo regime.
+
+### D-011 — Gordon: percorso sperimentale indipendente (2026-12-29)
+- Autorizzato da Antonio: riuso dei repository, ricerca deterministica separata su universo ampio, regole e costi dichiarati, prove retrospettive e shadow trading privo di ordini reali. Non sostituisce D-002 per la validazione di strategie operative né le protezioni D-003–D-010.
+- Dati non rettificati e High/Low riparati: studio Open/Close soltanto, nessuna promozione senza verifica fonte secondaria, azioni societarie/dividendi e test prospettici. Interfaccia e limiti in `gordon/README.md`. Nessun capitale reale.

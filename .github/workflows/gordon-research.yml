@@ -1,0 +1,80 @@
+name: Gordon EOD research (shadow only)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, gordon/research-v1]
+    paths:
+      - "gordon/*.py"
+      - "gordon/gordon_requests.json"
+      - ".github/workflows/gordon-research.yml"
+  schedule:
+    - cron: "45 19 * * 1-5"
+permissions:
+  contents: read
+concurrency:
+  group: gordon-research-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: antoniosanso/etf-datalake
+          path: _datalake
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install pandas==2.2.3 numpy==2.2.6
+      - name: Test timing, costs and paper safeguards
+        run: cd gordon && python -m unittest -v test_gordon_research.py
+      - name: Run full eligible universe
+        run: |
+          mkdir -p gordon-output
+          if test -f gordon/latest_summary.json; then
+            sha256sum gordon/latest_summary.json | awk '{print $1}' > gordon-output/previous_sha.txt
+          else
+            echo absent > gordon-output/previous_sha.txt
+          fi
+          python gordon/gordon_research.py --datalake _datalake --queue gordon/gordon_requests.json --outdir gordon-output --previous gordon/latest_summary.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gordon-research
+          path: gordon-output/
+          retention-days: 30
+  publish:
+    needs: research
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: gordon-research
+          path: gordon-output
+      - name: Publish only generic research summary, no private data
+        run: |
+          if test -f gordon/latest_summary.json; then
+            actual="$(sha256sum gordon/latest_summary.json | awk '{print $1}')"
+          else
+            actual=absent
+          fi
+          test "$actual" = "$(cat gordon-output/previous_sha.txt)" || { echo "Paper-state lease changed; refuse overwrite"; exit 1; }
+          cp gordon-output/gordon_summary.json gordon/latest_summary.json
+          cp gordon-output/audit.json gordon/latest_audit.json
+          git config user.name "gordon-research-bot"
+          git config user.email "gordon-research-bot@users.noreply.github.com"
+          git add gordon/latest_summary.json gordon/latest_audit.json
+          if ! git diff --cached --quiet; then
+            git commit -m "research: refresh EOD evidence and shadow ledger"
+            git push
+          fi

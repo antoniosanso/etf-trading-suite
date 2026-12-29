@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "experiments": [
+    {"id":"trend_50_200","kind":"ma","fast":50,"slow":200},
+    {"id":"trend_20_100","kind":"ma","fast":20,"slow":100},
+    {"id":"momentum_63_126","kind":"momentum","fast":63,"slow":126},
+    {"id":"momentum_21_63","kind":"momentum","fast":21,"slow":63},
+    {"id":"breakout_20_63","kind":"breakout","fast":20,"slow":63},
+    {"id":"breakout_50_126","kind":"breakout","fast":50,"slow":126},
+    {"id":"rsi_14_30_50","kind":"rsi","fast":14,"entry":30,"exit":50}
+  ]
+}

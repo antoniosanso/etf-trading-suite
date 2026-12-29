@@ -114,3 +114,6 @@ Se manca uno di questi elementi essenziali, la risposta corretta è sospendere l
 Quando sono coinvolti soldi reali, nessun livello tecnico, calcolo o consiglio operativo può essere pubblicato senza doppio controllo dei dati e verifica matematica. Se il dato non è disponibile o la struttura grafica non è sufficientemente chiara, va detto esplicitamente: non si deve produrre falsa precisione.
 
 Prima di usare la suite o formulare un'indicazione operativa leggere anche `DECISIONS.md` e applicare integralmente `RUNBOOK.md`.
+
+## Gordon — percorso di sola ricerca (2026-12-29)
+Il nuovo motore `gordon/gordon_research.py` affianca senza sostituire la suite operativa. Il file `gordon/gordon_requests.json` accetta solo regole deterministiche consentite; il workflow `Gordon EOD research (shadow only)` produce riepilogo, audit e artifact. Gordon legge `gordon/latest_summary.json` e `gordon/latest_audit.json`, verifica freschezza/provenienza e propone nuovi esperimenti; nessun ordine e nessun dato di conto. Il pilot datato è solo preliminare. Dettagli e limiti in `gordon/README.md`.
