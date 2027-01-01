@@ -7,6 +7,20 @@
       "repaired_bars": 540,
       "median_last20_value_proxy": 0.0
     },
+    "5OGE.MI": {
+      "sha256": "eb4667bac8576f39824b2ea1f77c33e76268934291f43f742450dfc4a98c48ee",
+      "rows": 988,
+      "last_date": "2026-12-30",
+      "repaired_bars": 380,
+      "median_last20_value_proxy": 514.74
+    },
+    "A01U.MI": {
+      "sha256": "718e2852062c9798a7dde26c2b8e16edc7dfe6fe47cb7469c4d475edf3361b50",
+      "rows": 543,
+      "last_date": "2026-12-30",
+      "repaired_bars": 66,
+      "median_last20_value_proxy": 0.0
+    },
     "AASI.MI": {
       "sha256": "b546fd945f56889952bf27b09002d5548c14d2447202d67316cff9003c4e0599",
       "rows": 2224,
@@ -15,24 +29,31 @@
       "median_last20_value_proxy": 215914.21500000003
     },
     "ACWI.MI": {
-      "sha256": "3e66c9368b2690903794179a9cfaf9d38aff22378630d58c78c3b4915b64d0ea",
+      "sha256": "d88b46e705fd726c4e180f827b23f044e15759757a16979b714563463d109062",
       "rows": 2062,
       "last_date": "2026-12-30",
-      "repaired_bars": 210,
+      "repaired_bars": 209,
       "median_last20_value_proxy": 597469.5
     },
+    "ADLU.MI": {
+      "sha256": "2c2895a8d0387f267c11155cd7de0b39ce5a82bcdbebbe9eb0842cd60484bf4a",
+      "rows": 554,
+      "last_date": "2026-12-30",
+      "repaired_bars": 156,
+      "median_last20_value_proxy": 8.644
+    },
     "AEJ.MI": {
-      "sha256": "33cbecd125e68294d9b3d48dd3c42e61940f0575de20f29e416928202d7f25cd",
+      "sha256": "34e298cc08300615382d5ece262eaf3da35a466362b4cfbc841529778c8285b9",
       "rows": 1992,
       "last_date": "2026-12-30",
       "repaired_bars": 380,
-      "median_last20_value_proxy": 314666.57499999995
+      "median_last20_value_proxy": 330170.18
     },
     "AGEB.MI": {
       "sha256": "a8896150d67fbc6557179fd871caf9d9f580edb7c9adf59b61176ef83893215f",
       "rows": 2282,
       "last_date": "2026-12-30",
-      "repaired_bars": 354,
+      "repaired_bars": 353,
       "median_last20_value_proxy": 24153.52
     },
     "AGED.MI": {
@@ -53,7 +74,7 @@
       "sha256": "976851a9761f826e8b9201e92b37dd8b3a96aa92fb7ef2985fe6c2c7fe961766",
       "rows": 2216,
       "last_date": "2026-12-30",
-      "repaired_bars": 118,
+      "repaired_bars": 117,
       "median_last20_value_proxy": 118698.13999999998
     },
     "AIAI.MI": {
@@ -84,6 +105,13 @@
       "repaired_bars": 269,
       "median_last20_value_proxy": 3836.82
     },
+    "AIUU.MI": {
+      "sha256": "f5e23e42258fef6a610ff0c920bc4dec77cffd44fa3962e9996cc014f6054072",
+      "rows": 768,
+      "last_date": "2026-12-30",
+      "repaired_bars": 139,
+      "median_last20_value_proxy": 0.0
+    },
     "AJEUAS.MI": {
       "sha256": "c95e63e75ab71f75a629eb9ccddf5e14be34594f28727f96e2b9e3a13829e019",
       "rows": 2282,
@@ -102,8 +130,22 @@
       "sha256": "e6f40f0a61d86744f2d896c10be7e5fe6e0a29691b6aaee0f9c0b90d50418b9f",
       "rows": 562,
       "last_date": "2026-12-30",
-      "repaired_bars": 186,
+      "repaired_bars": 185,
       "median_last20_value_proxy": 66435.688
+    },
+    "ASRD.MI": {
+      "sha256": "27a5815d04a8cea1f0ebde561b13a0ee481beac753680d610df90840017a03f5",
+      "rows": 1453,
+      "last_date": "2026-12-30",
+      "repaired_bars": 697,
+      "median_last20_value_proxy": 29576.826
+    },
+    "AWDE.MI": {
+      "sha256": "87ccc89d39eb7563e08b60df47ef7531ce490fe23e9b842c9b452e5f53e0ddb7",
+      "rows": 505,
+      "last_date": "2026-12-30",
+      "repaired_bars": 132,
+      "median_last20_value_proxy": 0.0
     },
     "AWDU.MI": {
       "sha256": "467d4d0ab545c234573cad43c6598b72e182c1780b939453db216329cd064d3c",
@@ -113,7 +155,7 @@
       "median_last20_value_proxy": 313.163
     },
     "BATT.MI": {
-      "sha256": "956f77a21d6b13ca781f7a2c057e9c565d85614213db54d9795819d780aa5794",
+      "sha256": "5a7fe7c1d3613b5bd320c6f4dfb3f4596ebfa841c31feab3e1ebe5fe17e7153c",
       "rows": 2243,
       "last_date": "2026-12-30",
       "repaired_bars": 181,
@@ -141,7 +183,7 @@
       "median_last20_value_proxy": 283967.63
     },
     "BNKE.MI": {
-      "sha256": "5d1895ee09912331d9bd5e33adb9a20501e6aaddf370164bece97261a564b0a6",
+      "sha256": "581353971db1bc21de74502ee62acb7b9f0ef767f75aaaac13f0efdbefbe52fc",
       "rows": 2061,
       "last_date": "2026-12-30",
       "repaired_bars": 145,
@@ -160,6 +202,13 @@
       "last_date": "2026-12-30",
       "repaired_bars": 97,
       "median_last20_value_proxy": 186631.36
+    },
+    "BT27.MI": {
+      "sha256": "6253059a40df6bc077b982a4f53ec0efc6853474bcaf573ec9d2e440bfd588ee",
+      "rows": 672,
+      "last_date": "2026-12-30",
+      "repaired_bars": 69,
+      "median_last20_value_proxy": 1965.972
     },
     "BTC.MI": {
       "sha256": "e79e908f3222b8c3532bf54ebdc74d3452cdada5dc2d51d07a0187dd9571790d",
@@ -228,8 +277,29 @@
       "sha256": "3006bb7c74446991761d809a30f435bb08a4e5b3e178f8ea3ff85b87f004b16d",
       "rows": 2281,
       "last_date": "2026-12-30",
-      "repaired_bars": 964,
+      "repaired_bars": 963,
       "median_last20_value_proxy": 22573.175
+    },
+    "CHIN.MI": {
+      "sha256": "0d53dd67ac6d0bb7dfb42de7a5dadb41ed2dd177aef3e830921772507cea77e1",
+      "rows": 807,
+      "last_date": "2026-12-30",
+      "repaired_bars": 267,
+      "median_last20_value_proxy": 14672.704000000002
+    },
+    "CHINE.MI": {
+      "sha256": "bdd962dcc7147ae4b31c4c5e3a9955c0c3dd59646847f904413b0c24c5affbe2",
+      "rows": 1348,
+      "last_date": "2026-12-30",
+      "repaired_bars": 479,
+      "median_last20_value_proxy": 3.27
+    },
+    "CLIMA.MI": {
+      "sha256": "46f6c9dffc71b9ab6789178eaa90aec331e4cdae63ac8eeaf31c2d2fa5605bc9",
+      "rows": 1459,
+      "last_date": "2026-12-30",
+      "repaired_bars": 56,
+      "median_last20_value_proxy": 0.0
     },
     "CLIP.MI": {
       "sha256": "bbcca634f6f7ca37e8a39328f506608457208a0ebfcd461d96c2c347f31e55a0",
@@ -237,6 +307,20 @@
       "last_date": "2026-12-30",
       "repaired_bars": 183,
       "median_last20_value_proxy": 5091.018
+    },
+    "CNEW.MI": {
+      "sha256": "c0393f0049a7c214131e9670eafeb506a1454d2f888859078820c574c5b79de4",
+      "rows": 1329,
+      "last_date": "2026-12-30",
+      "repaired_bars": 459,
+      "median_last20_value_proxy": 136.388
+    },
+    "COOL.MI": {
+      "sha256": "5127e849b29fac0a1a0ae9be30048eb74856a0e8117a966e6131f1ed02742da4",
+      "rows": 1278,
+      "last_date": "2026-12-30",
+      "repaired_bars": 454,
+      "median_last20_value_proxy": 2057.5370000000003
     },
     "CROP.MI": {
       "sha256": "f7bdbe815fbc6afc83a63d7fa36f8ca3aabb61150e17d1882b08043f7fce9b58",
@@ -260,7 +344,7 @@
       "median_last20_value_proxy": 664152.75
     },
     "CSSPX.MI": {
-      "sha256": "ac837434c0cc72c2e6c9b43c2e6e35ddbbbea3685f74e79278e301793b24f4de",
+      "sha256": "d6630803becb9ccbd2353fca0332669f21f31144a1dcf5312496f0e082134706",
       "rows": 2281,
       "last_date": "2026-12-30",
       "repaired_bars": 4,
@@ -277,7 +361,7 @@
       "sha256": "d76739ff2d329aa508e3409864f79c9a307573f2c4702b6b833a9c0e0eaf9129",
       "rows": 2282,
       "last_date": "2026-12-30",
-      "repaired_bars": 722,
+      "repaired_bars": 721,
       "median_last20_value_proxy": 44405.0
     },
     "CYBR.MI": {
@@ -295,10 +379,10 @@
       "median_last20_value_proxy": 178771.9965
     },
     "DEFS.MI": {
-      "sha256": "962cb5da2af483d20af429d0aefed715fbb1f8afc10f2a8964d63272dc4274c3",
+      "sha256": "58941b92dfd52f3dfd62a88093ad8efd0bf418ea2de36e5936bd20acbbb7d704",
       "rows": 396,
       "last_date": "2026-12-30",
-      "repaired_bars": 39,
+      "repaired_bars": 38,
       "median_last20_value_proxy": 205130.249
     },
     "DFEA.MI": {
@@ -307,6 +391,20 @@
       "last_date": "2026-12-30",
       "repaired_bars": 510,
       "median_last20_value_proxy": 520.9725000000001
+    },
+    "DHSF.MI": {
+      "sha256": "4acbdb93889893ecb0665fdd1108b187075a2bc06d969a2b71833c6b4b5f3331",
+      "rows": 2283,
+      "last_date": "2026-12-30",
+      "repaired_bars": 229,
+      "median_last20_value_proxy": 0.0
+    },
+    "DRGN.MI": {
+      "sha256": "518ef6d71cfa628ea295fb7fad7b01515c90d1f781584e8bcfa69a8a7c6c5f76",
+      "rows": 1539,
+      "last_date": "2026-12-30",
+      "repaired_bars": 461,
+      "median_last20_value_proxy": 0.0
     },
     "DXEZ.MI": {
       "sha256": "af200dbffb6b11fded0ff0445e32383fb5493c01f0255018815de92cbf64dbea",
@@ -371,6 +469,13 @@
       "repaired_bars": 246,
       "median_last20_value_proxy": 257861.2
     },
+    "ECO.MI": {
+      "sha256": "1733808330ba8ede0fb7b662dcc31c730ca8f1dae1e7fbcc71fcd5d786145d42",
+      "rows": 1654,
+      "last_date": "2026-12-30",
+      "repaired_bars": 456,
+      "median_last20_value_proxy": 0.0
+    },
     "EEMK.MI": {
       "sha256": "82162aa6f5f2e96947aca29a132c304c2ad1c1fe284804819366be11c3c93a8f",
       "rows": 2281,
@@ -392,6 +497,13 @@
       "repaired_bars": 560,
       "median_last20_value_proxy": 333.851
     },
+    "EGRO.MI": {
+      "sha256": "1cf4222af92f0615913ebee216f56d12c31115a0940ce53c927d051f4e730e7c",
+      "rows": 1348,
+      "last_date": "2026-12-30",
+      "repaired_bars": 338,
+      "median_last20_value_proxy": 0.0
+    },
     "EIB3.MI": {
       "sha256": "88b5ea09d0cf89361633e4a455fcbf1953e7646abd9782e7cfb62eabf80bffce",
       "rows": 1865,
@@ -405,6 +517,20 @@
       "last_date": "2026-12-30",
       "repaired_bars": 504,
       "median_last20_value_proxy": 38524.9425
+    },
+    "EJAH.MI": {
+      "sha256": "bb92ee523f64d1f6e07018fbca0a9db5b049a0baeddaaaf418533c85cb8d0fc6",
+      "rows": 2281,
+      "last_date": "2026-12-30",
+      "repaired_bars": 882,
+      "median_last20_value_proxy": 1909.8875
+    },
+    "EJEGSS.MI": {
+      "sha256": "5b2c94e1cd9b3cd71345624d46f9b7b4fa64137d6982902308dcb4db7d4ed51d",
+      "rows": 1142,
+      "last_date": "2026-12-30",
+      "repaired_bars": 94,
+      "median_last20_value_proxy": 0.0
     },
     "EMAE.MI": {
       "sha256": "e0934ef84b2dbf69c271ccd5f4f7244d4d514d60c5401a6750adbf9c34662a35",
@@ -480,7 +606,7 @@
       "sha256": "55009eecdf8d1720937fd1011c8b1eb8fb30d9f2fda70169053c69f2c28b4afb",
       "rows": 2281,
       "last_date": "2026-12-30",
-      "repaired_bars": 600,
+      "repaired_bars": 599,
       "median_last20_value_proxy": 89547.465
     },
     "EPRE.MI": {
@@ -504,12 +630,40 @@
       "repaired_bars": 678,
       "median_last20_value_proxy": 172950.3625
     },
+    "ETFUSC.MI": {
+      "sha256": "f703c85a5a8403f342bd2a5862343c814d695a99d6ed820d94ca24e1cf79e1f8",
+      "rows": 1831,
+      "last_date": "2026-12-30",
+      "repaired_bars": 871,
+      "median_last20_value_proxy": 0.0
+    },
+    "ETFUST.MI": {
+      "sha256": "3c5eda88ae02d830691f9ea371bd8e32075499d563e38d045aec4781990c40d1",
+      "rows": 1971,
+      "last_date": "2026-12-30",
+      "repaired_bars": 664,
+      "median_last20_value_proxy": 8.446
+    },
     "EUHI.MI": {
-      "sha256": "97f90d1c5d79d3a3acae04cd33b0a9432fa494dd98389c061141270bb1992232",
+      "sha256": "9e56f0987c43ac3e8caa624318a5fca6af9770c0ee9e208a55bb88a3c34228b4",
       "rows": 2281,
       "last_date": "2026-12-30",
       "repaired_bars": 384,
       "median_last20_value_proxy": 136575.86
+    },
+    "EUPA.MI": {
+      "sha256": "91e37e07db19b6bd42cb2bb9acd393a6b38aeb7411dec1858c4535eef31b829c",
+      "rows": 1629,
+      "last_date": "2026-12-30",
+      "repaired_bars": 810,
+      "median_last20_value_proxy": 1436.27
+    },
+    "EURO.MI": {
+      "sha256": "e24d7b7f2b6b4a5cf6685c0abb6c5cbbab8f0b89538b397279b7b174ae6d282a",
+      "rows": 2281,
+      "last_date": "2026-12-30",
+      "repaired_bars": 1082,
+      "median_last20_value_proxy": 25481.55
     },
     "EUSD.MI": {
       "sha256": "b910356f52294ce45af3912c130f1fbee9f0989770b8264059d4fc3fa7df0d8c",
@@ -560,6 +714,13 @@
       "repaired_bars": 474,
       "median_last20_value_proxy": 2246.4
     },
+    "FAMSFF.MI": {
+      "sha256": "95bfb4cf953768f211d356dc7d3453f5d06115beb8dc8b3677dc26319f4475c2",
+      "rows": 1086,
+      "last_date": "2026-12-30",
+      "repaired_bars": 474,
+      "median_last20_value_proxy": 853.905
+    },
     "FAMWCS.MI": {
       "sha256": "6b6ddcb8b24ccf3d34945e94243893661d70a90a865a513918717f8d8beb25d7",
       "rows": 1087,
@@ -588,6 +749,20 @@
       "repaired_bars": 492,
       "median_last20_value_proxy": 8236.288499999999
     },
+    "FEUI.MI": {
+      "sha256": "818b87f0861bbf50e789722b264934de13f064003bccc449fc2f7972e8b6f148",
+      "rows": 1294,
+      "last_date": "2026-12-30",
+      "repaired_bars": 448,
+      "median_last20_value_proxy": 248.674
+    },
+    "FEUZ.MI": {
+      "sha256": "32454d44198756b4e0fb55c4387cbe57bb14a7d679e51cb8c391f3614dffdd1b",
+      "rows": 2090,
+      "last_date": "2026-12-30",
+      "repaired_bars": 570,
+      "median_last20_value_proxy": 0.0
+    },
     "FGEU.MI": {
       "sha256": "5d38ef818c4a071111535fe76b180ba16482614a85f892e60ff377e250c5fd68",
       "rows": 1328,
@@ -609,6 +784,13 @@
       "repaired_bars": 423,
       "median_last20_value_proxy": 74863.51000000001
     },
+    "FLUSA.MI": {
+      "sha256": "958d547c0ec1d79508ec0be28f794a8a28cf0a42399c97f791c291d873562e79",
+      "rows": 341,
+      "last_date": "2026-12-30",
+      "repaired_bars": 58,
+      "median_last20_value_proxy": 29.603
+    },
     "FLXB.MI": {
       "sha256": "33efe839305d3ffaa0827cec3db738a8ab9d1f68553998d888ef7e7ded5508c8",
       "rows": 1914,
@@ -620,7 +802,7 @@
       "sha256": "f40d3d41e1d12cc1b9a30ec4c15236cbc9d3b32a58230e1af0652fec876e1a23",
       "rows": 1918,
       "last_date": "2026-12-30",
-      "repaired_bars": 321,
+      "repaired_bars": 320,
       "median_last20_value_proxy": 190839.3275
     },
     "FLXE.MI": {
@@ -634,8 +816,15 @@
       "sha256": "bd6f7e9fa3911c58224f5c69c7a5cefebceaeb6aefd46a0781d292f3a1e141fd",
       "rows": 862,
       "last_date": "2026-12-30",
-      "repaired_bars": 176,
+      "repaired_bars": 175,
       "median_last20_value_proxy": 0.0
+    },
+    "FOHW.MI": {
+      "sha256": "97559482bd857cf7ba77dd7ce3347f04b38159d11b8f1f8d28326f20457d2cf8",
+      "rows": 870,
+      "last_date": "2026-12-30",
+      "repaired_bars": 184,
+      "median_last20_value_proxy": 1031.6125
     },
     "FOO.MI": {
       "sha256": "a4c57879fc4c13c8dcb049f8eb24d7105a23607384562105ef2aded1d0a2ae1b",
@@ -648,8 +837,15 @@
       "sha256": "9a44a9d389566e13673e0ae712c4dae517ee732139690067abf687993a963e89",
       "rows": 1326,
       "last_date": "2026-12-30",
-      "repaired_bars": 483,
+      "repaired_bars": 482,
       "median_last20_value_proxy": 87961.344
+    },
+    "FUSU.MI": {
+      "sha256": "8ed730ac83c96f688628eb869edb7ebe0f6dd6e1698bd1f0f45d8722177dd0ff",
+      "rows": 1324,
+      "last_date": "2026-12-30",
+      "repaired_bars": 349,
+      "median_last20_value_proxy": 62006.276999999995
     },
     "FXC.MI": {
       "sha256": "280123965351ce4b2a02561f7d5ec75650dfa522052df3f4e2784296d07d60bc",
@@ -662,7 +858,7 @@
       "sha256": "5e8750dbc16f508f62c1b7267115b31f59179f0c381d72f72dc1cfdcd01e3043",
       "rows": 2280,
       "last_date": "2026-12-30",
-      "repaired_bars": 373,
+      "repaired_bars": 372,
       "median_last20_value_proxy": 210302.83000000002
     },
     "GAGH.MI": {
@@ -672,12 +868,33 @@
       "repaired_bars": 300,
       "median_last20_value_proxy": 68428.41
     },
+    "GCLE.MI": {
+      "sha256": "0b26a8e5d3bc52bef61e9ffd4e7fcef71977b88779b553047ca183a7b3462dc0",
+      "rows": 1457,
+      "last_date": "2026-12-30",
+      "repaired_bars": 724,
+      "median_last20_value_proxy": 100.77000000000001
+    },
     "GENDED.MI": {
       "sha256": "69d149b161edbb6bf99bfc83a1ac6f621e0865ea0dfabcfeab5d027e7e98632e",
       "rows": 1944,
       "last_date": "2026-12-30",
       "repaired_bars": 516,
       "median_last20_value_proxy": 13607.1025
+    },
+    "GENDEE.MI": {
+      "sha256": "f5e61e73a1d25f555bd09e5d38517ce259022ebed10594237ee9523bd67a8795",
+      "rows": 2234,
+      "last_date": "2026-12-30",
+      "repaired_bars": 804,
+      "median_last20_value_proxy": 0.0
+    },
+    "GEU7C.MI": {
+      "sha256": "22718d42995d4eb7941728fc6a2af23ee7193dab2407baeea62fdf072ca3c3b5",
+      "rows": 361,
+      "last_date": "2026-12-30",
+      "repaired_bars": 40,
+      "median_last20_value_proxy": 0.0
     },
     "GFA.MI": {
       "sha256": "ec41b6ebbdbdff8799baf645dc242504a28bf31f7c9f8411868b1889b76898fc",
@@ -693,6 +910,13 @@
       "repaired_bars": 383,
       "median_last20_value_proxy": 417.7025
     },
+    "GIST.MI": {
+      "sha256": "e73094134edfe06e95761ea02eafe28489563d375f0b2c407b64913b8f9df1f1",
+      "rows": 2011,
+      "last_date": "2026-12-30",
+      "repaired_bars": 649,
+      "median_last20_value_proxy": 672.6890000000001
+    },
     "GOAT.MI": {
       "sha256": "db7737f241b47d1200d84fe72589762396525fc0458d812e7dbdb678b5e6cf46",
       "rows": 1597,
@@ -707,6 +931,27 @@
       "repaired_bars": 391,
       "median_last20_value_proxy": 78162.63
     },
+    "GRCTB.MI": {
+      "sha256": "af586a58fddd7840ae70fdb6a708c3380e562622218cbe2acb12ece4dc59f13a",
+      "rows": 492,
+      "last_date": "2026-12-30",
+      "repaired_bars": 33,
+      "median_last20_value_proxy": 0.0
+    },
+    "GREAL.MI": {
+      "sha256": "d1f15361f29ebb24bcc661df5066dc60783ea7b23c22adb11f9521fe384a44fe",
+      "rows": 1777,
+      "last_date": "2026-12-30",
+      "repaired_bars": 442,
+      "median_last20_value_proxy": 0.0
+    },
+    "GREIT.MI": {
+      "sha256": "5cb7eef37dab08e3d20096bc7d8bf8eab12aa66c318d7ca09b71bb96b4868866",
+      "rows": 590,
+      "last_date": "2026-12-30",
+      "repaired_bars": 123,
+      "median_last20_value_proxy": 0.0
+    },
     "GRID.MI": {
       "sha256": "7d4cb6993e06407261c341b923f6da960dfba93bfd1f0edaf5ba7876c47e847b",
       "rows": 1183,
@@ -714,12 +959,33 @@
       "repaired_bars": 237,
       "median_last20_value_proxy": 1471332.7025
     },
+    "GSGR.MI": {
+      "sha256": "d2bb4dfdc985749d94f0e2b9c54d025dc87d23810a8985fc392a29ebddfbe0ec",
+      "rows": 726,
+      "last_date": "2026-12-30",
+      "repaired_bars": 64,
+      "median_last20_value_proxy": 0.0
+    },
+    "GSLC.MI": {
+      "sha256": "076d2113b8e9f5e2f3cedefa7a7a329030bc1717f6c3ec19ece596ee9dce4874",
+      "rows": 1802,
+      "last_date": "2026-12-30",
+      "repaired_bars": 638,
+      "median_last20_value_proxy": 0.0
+    },
     "GUARD.MI": {
       "sha256": "b35541fdf39b5d128bb1fd703be6a4bb0a3e5fd39b8dd310f8ad44cab0e89953",
       "rows": 388,
       "last_date": "2026-12-30",
       "repaired_bars": 155,
       "median_last20_value_proxy": 42635.490000000005
+    },
+    "H13E.MI": {
+      "sha256": "6a32d5f492d015729072d8e8ee5f203e3851348eee56b1dd0e043196ba0761d2",
+      "rows": 441,
+      "last_date": "2026-12-30",
+      "repaired_bars": 57,
+      "median_last20_value_proxy": 0.0
     },
     "H50E.MI": {
       "sha256": "031e839846608476ce345f12ed3718cd5c01c1ea87cd99b1670657f0088ee8ae",
@@ -735,6 +1001,20 @@
       "repaired_bars": 486,
       "median_last20_value_proxy": 17816.322
     },
+    "HECB.MI": {
+      "sha256": "dfe076d728350bf04f3731b7ded61b55241adddfad708ba77ea53adbd2ccca78",
+      "rows": 313,
+      "last_date": "2026-12-30",
+      "repaired_bars": 39,
+      "median_last20_value_proxy": 0.0
+    },
+    "HGAE.MI": {
+      "sha256": "c46e4aa9a4520cff83f4287d0aff9f57638e487042bcacbf25b46918b6d6436e",
+      "rows": 642,
+      "last_date": "2026-12-30",
+      "repaired_bars": 124,
+      "median_last20_value_proxy": 0.0
+    },
     "HIDIV.MI": {
       "sha256": "7e92e36fa42b28d2426a631bc81e0885681c625f1a5bd26a95f13cc255ac21bb",
       "rows": 454,
@@ -743,10 +1023,10 @@
       "median_last20_value_proxy": 31743.17
     },
     "HLTW.MI": {
-      "sha256": "200113c64d43f36d8db2c2812b729139f812ee0b019fed5dd9b634b9cb378c98",
+      "sha256": "d058815a90a7e1889b60ee5f416d2cb1cec28ad93babb7428cd01675798b88c6",
       "rows": 2283,
       "last_date": "2026-12-30",
-      "repaired_bars": 158,
+      "repaired_bars": 157,
       "median_last20_value_proxy": 310062.6
     },
     "HMCA.MI": {
@@ -763,6 +1043,13 @@
       "repaired_bars": 237,
       "median_last20_value_proxy": 150084.33
     },
+    "HPNA.MI": {
+      "sha256": "172c812a93a8f0faa6267e65521ca68d60192ac1cdba23a1f0b5a0a57df500ab",
+      "rows": 306,
+      "last_date": "2026-12-30",
+      "repaired_bars": 48,
+      "median_last20_value_proxy": 0.0
+    },
     "HPRD.MI": {
       "sha256": "b5c9a8a0399cc0a7ddde91ceb68f3285800c45015b47c342099e7d19fca2f2b5",
       "rows": 2017,
@@ -777,6 +1064,13 @@
       "repaired_bars": 817,
       "median_last20_value_proxy": 109214.217
     },
+    "HSGE.MI": {
+      "sha256": "451517f41b2025bf5a49aecac72ae10d9887973853309b0b5a4f482afe4e791d",
+      "rows": 853,
+      "last_date": "2026-12-30",
+      "repaired_bars": 46,
+      "median_last20_value_proxy": 0.0
+    },
     "HSPD.MI": {
       "sha256": "163472fd3bd13af142ab2b752e8a08ecc19ad292b7a95a05f3a29d82c347e5fd",
       "rows": 2281,
@@ -784,12 +1078,12 @@
       "repaired_bars": 1312,
       "median_last20_value_proxy": 100302.625
     },
-    "HSTE.MI": {
-      "sha256": "a5949e9c6ccf32ebaa7d3068f3ac0fe6279296820800bae0ac573e41284946eb",
-      "rows": 1518,
+    "HSWD.MI": {
+      "sha256": "576218a17a945dbaa5c29417c6d2cc3ce82d802a4011a45983a2f46d39151b18",
+      "rows": 1646,
       "last_date": "2026-12-30",
-      "repaired_bars": 152,
-      "median_last20_value_proxy": 235657.6085
+      "repaired_bars": 731,
+      "median_last20_value_proxy": 12527.365
     },
     "HSXD.MI": {
       "sha256": "ee7abe1d3d16fddc7f3abb63c0e8d745614c18fcfea4d9e4ac00bea6b15a3fda",
@@ -805,8 +1099,15 @@
       "repaired_bars": 25,
       "median_last20_value_proxy": 60.71600000000001
     },
+    "HYEM.MI": {
+      "sha256": "2dd45a601845bbcfe27215e439be3e710b67e04b585852f46b554c26b91f0ea4",
+      "rows": 2179,
+      "last_date": "2026-12-30",
+      "repaired_bars": 942,
+      "median_last20_value_proxy": 14901.575
+    },
     "HYSRI.MI": {
-      "sha256": "086b19b72dff3897eb1d21e4a4f338769dc852fa215c3c4b07850a7842598c39",
+      "sha256": "7393be7481b75eb1eccca463813d26d8bc54c74b50bd5c4a9687213574e6279e",
       "rows": 1455,
       "last_date": "2026-12-30",
       "repaired_bars": 261,
@@ -840,6 +1141,20 @@
       "repaired_bars": 1006,
       "median_last20_value_proxy": 8459.496
     },
+    "IQEC.MI": {
+      "sha256": "a1677b8cbef946711b8142fcfd31bf28d247a1569bebfef4e41369ae7db8fb87",
+      "rows": 2184,
+      "last_date": "2026-12-30",
+      "repaired_bars": 167,
+      "median_last20_value_proxy": 0.0
+    },
+    "IQEE.MI": {
+      "sha256": "5239a3a0cb57d3df1f78da8ba91b8e17f72f25abd2c42d4d66999003bcd0a7a1",
+      "rows": 2119,
+      "last_date": "2026-12-30",
+      "repaired_bars": 163,
+      "median_last20_value_proxy": 0.0
+    },
     "IQJP.MI": {
       "sha256": "ef8110b65b8790cd6388e07f0db4d01658c6d68a83097166e0c23a301f8709f1",
       "rows": 2191,
@@ -851,7 +1166,7 @@
       "sha256": "98e1a0fddcbad97b3622ad4d3eb730427eedc977eac5e81eb2d2a38a6e545a63",
       "rows": 1167,
       "last_date": "2026-12-30",
-      "repaired_bars": 230,
+      "repaired_bars": 229,
       "median_last20_value_proxy": 235491.8875
     },
     "ISF.MI": {
@@ -860,6 +1175,13 @@
       "last_date": "2026-12-30",
       "repaired_bars": 356,
       "median_last20_value_proxy": 276024.962
+    },
+    "ITPD.MI": {
+      "sha256": "31baa32aebbe749de55ed20eeff5e3016c682eaef339173258250db9c8eb8794",
+      "rows": 1228,
+      "last_date": "2026-12-30",
+      "repaired_bars": 402,
+      "median_last20_value_proxy": 203.12050000000002
     },
     "JAPAN.MI": {
       "sha256": "882dbbfb44548f49ac17e41e2f503fb04378edae8ef1e1d2112cddea130d3383",
@@ -881,6 +1203,13 @@
       "last_date": "2026-12-30",
       "repaired_bars": 839,
       "median_last20_value_proxy": 0.0
+    },
+    "JMBA.MI": {
+      "sha256": "120b845e5c16221631bbc0afceec82e0e477762f1bd58872cd9f884a9d0f369e",
+      "rows": 1794,
+      "last_date": "2026-12-30",
+      "repaired_bars": 823,
+      "median_last20_value_proxy": 11390.225
     },
     "JNKE.MI": {
       "sha256": "31e5052206031579d671abfd1714dea71c7a92cd777f5fb51f774bf4c8e8c747",
@@ -994,6 +1323,13 @@
       "repaired_bars": 203,
       "median_last20_value_proxy": 816025.7249999999
     },
+    "METE.MI": {
+      "sha256": "2d70b235d83f81dce54bc518d63bea218b9a3e10b3d9dcd330c7e5e420b2548b",
+      "rows": 1080,
+      "last_date": "2026-12-30",
+      "repaired_bars": 496,
+      "median_last20_value_proxy": 1672.9850000000001
+    },
     "MMLP.MI": {
       "sha256": "e2d375ed2e69783facd9f74547368ebf458993d1571f467be276b0a38a9a9d6e",
       "rows": 1634,
@@ -1015,11 +1351,25 @@
       "repaired_bars": 1117,
       "median_last20_value_proxy": 95752.59999999999
     },
+    "NTSG.MI": {
+      "sha256": "d241797242def86ffa7fed4d231d5b136049d6a7885d69751f0ee6f29fe7a5a0",
+      "rows": 534,
+      "last_date": "2026-12-30",
+      "repaired_bars": 158,
+      "median_last20_value_proxy": 108828.945
+    },
     "NTSZ.MI": {
       "sha256": "0b85f6935370ef6504e7d39a2dbf795b9aa5114c751c9d8f849002b4936751a1",
       "rows": 304,
       "last_date": "2026-12-30",
       "repaired_bars": 112,
+      "median_last20_value_proxy": 0.0
+    },
+    "OG35.MI": {
+      "sha256": "54479d660f06c50781353aef6ba13dc70aba0f334b39f39852745f5b52308124",
+      "rows": 1570,
+      "last_date": "2026-12-30",
+      "repaired_bars": 557,
       "median_last20_value_proxy": 0.0
     },
     "PADV.MI": {
@@ -1040,7 +1390,7 @@
       "sha256": "a30da560d75fc3e95ad4a46f4d226143fea0759987e8cbd336377c09ac1e4dcf",
       "rows": 2282,
       "last_date": "2026-12-30",
-      "repaired_bars": 977,
+      "repaired_bars": 976,
       "median_last20_value_proxy": 65074.3475
     },
     "R2US.MI": {
@@ -1057,11 +1407,18 @@
       "repaired_bars": 105,
       "median_last20_value_proxy": 924246.246
     },
+    "REEU.MI": {
+      "sha256": "15b57d4f534f9cce2b9b833bacc41bf9b120eab298f3cfea0100ba0eceac0cac",
+      "rows": 792,
+      "last_date": "2026-12-30",
+      "repaired_bars": 334,
+      "median_last20_value_proxy": 457.1425
+    },
     "RENW.MI": {
       "sha256": "e99afba7d5325420b3d16d0b4136c4db50bbfe7a3f862b793a6bf984bc7bc844",
       "rows": 1547,
       "last_date": "2026-12-30",
-      "repaired_bars": 250,
+      "repaired_bars": 249,
       "median_last20_value_proxy": 151086.998
     },
     "REUS.MI": {
@@ -1078,11 +1435,18 @@
       "repaired_bars": 316,
       "median_last20_value_proxy": 6026.0875
     },
+    "RIEM.MI": {
+      "sha256": "45d29ec403a153050a6a21d031aeaf911c06c7bd3640fd9cfc2ba0db2d465056",
+      "rows": 625,
+      "last_date": "2026-12-30",
+      "repaired_bars": 88,
+      "median_last20_value_proxy": 0.0
+    },
     "RS2K.MI": {
       "sha256": "6c16cade27ed9d32f204067824a9d1a9463003e04103a9564b0c62d7c36b04aa",
       "rows": 2224,
       "last_date": "2026-12-30",
-      "repaired_bars": 266,
+      "repaired_bars": 265,
       "median_last20_value_proxy": 49305.600000000006
     },
     "SAUDI.MI": {
@@ -1092,6 +1456,13 @@
       "repaired_bars": 186,
       "median_last20_value_proxy": 6094.327499999999
     },
+    "SCAR.MI": {
+      "sha256": "adac83e7993e06aef9d85e5fdfc08ec1d06ddaadb5932df92123d05185a8699b",
+      "rows": 741,
+      "last_date": "2026-12-30",
+      "repaired_bars": 91,
+      "median_last20_value_proxy": 0.0
+    },
     "SCWX.MI": {
       "sha256": "a45e9420ffd539ebc48b9e2a9c5b2d3866cf337676b22f656a1be875b78e9c10",
       "rows": 472,
@@ -1100,11 +1471,18 @@
       "median_last20_value_proxy": 57398.974
     },
     "SDIV.MI": {
-      "sha256": "e239423b3f55ed63f2a283a9ed30927725b68ef10c1bba5e4410eb5ef65d49c3",
+      "sha256": "cd55c259abe2cd38b4c1377cbc304f50c9a663ce2f836533aa7d41efe6701fb2",
       "rows": 1232,
       "last_date": "2026-12-30",
-      "repaired_bars": 132,
+      "repaired_bars": 131,
       "median_last20_value_proxy": 445361.7165
+    },
+    "SDJE50.MI": {
+      "sha256": "2452b36bd0e2e710d2938a0df5a2b00acddcf5aea7394acbd5f15d255bbefc00",
+      "rows": 2281,
+      "last_date": "2026-12-30",
+      "repaired_bars": 1136,
+      "median_last20_value_proxy": 24656.85
     },
     "SEGA.MI": {
       "sha256": "b204542469b13ee6f260c58960d099ccba16f2bf4bcb4c11ea106dd8f65ef255",
@@ -1121,11 +1499,11 @@
       "median_last20_value_proxy": 1549438.5420000001
     },
     "SEUC.MI": {
-      "sha256": "ed9cad99f77218a7a78e84d969d555e1f18add7f44bf96b7880dd78942507037",
+      "sha256": "2a6bdc010913125293cbc11c3206bddec4b9d9a19d8f6a92d141141a059a7f7a",
       "rows": 2281,
       "last_date": "2026-12-30",
       "repaired_bars": 70,
-      "median_last20_value_proxy": 37536.225000000006
+      "median_last20_value_proxy": 41519.100000000006
     },
     "SP1E.MI": {
       "sha256": "10eafc537d5d3c002fd7b9511dac3d226bab8a70ec52b472f7079ba999096efd",
@@ -1147,6 +1525,13 @@
       "last_date": "2026-12-30",
       "repaired_bars": 103,
       "median_last20_value_proxy": 96980.837
+    },
+    "SRIUC.MI": {
+      "sha256": "b22f4a8c51f409279eb2d3c9525dcb0eda91655cfda179ad04e6ef6d8b5b15a1",
+      "rows": 838,
+      "last_date": "2026-12-30",
+      "repaired_bars": 183,
+      "median_last20_value_proxy": 11.064
     },
     "SRSA.MI": {
       "sha256": "93e5b3035e22bd1371c20783e77de1b9eae81d4459f70c2ba2fe546bfb135bef",
@@ -1189,6 +1574,13 @@
       "last_date": "2026-12-30",
       "repaired_bars": 620,
       "median_last20_value_proxy": 48477.4
+    },
+    "STRX.MI": {
+      "sha256": "ac0387e73ffee50ac0fd3b33e12e6a195a9436dbd74ae85efc7697e2ed44bed3",
+      "rows": 2281,
+      "last_date": "2026-12-30",
+      "repaired_bars": 1020,
+      "median_last20_value_proxy": 607.23
     },
     "STSX.MI": {
       "sha256": "692e7ec9bfbfcb15337d29312a74b3f80e62f83300c0154878c7c6fbbf50a4c6",
@@ -1253,6 +1645,13 @@
       "repaired_bars": 255,
       "median_last20_value_proxy": 14895.810000000001
     },
+    "TFRN.MI": {
+      "sha256": "212db740b0103023f91e03d449ef65893689a66707c7f0a5ad51051cb6b36804",
+      "rows": 1945,
+      "last_date": "2026-12-30",
+      "repaired_bars": 482,
+      "median_last20_value_proxy": 2856.75
+    },
     "TIPS.MI": {
       "sha256": "9cacdd17ba69c4c74432d141227afb60f1e3c6f978386bd8749e8ebe03028333",
       "rows": 2281,
@@ -1271,8 +1670,15 @@
       "sha256": "59dee103d6ad9e73f3327310d9f2058ec6bb21329e31d64141b308d9b0955c3b",
       "rows": 2207,
       "last_date": "2026-12-30",
-      "repaired_bars": 965,
+      "repaired_bars": 964,
       "median_last20_value_proxy": 39850.83
+    },
+    "TRS3.MI": {
+      "sha256": "a582fbb326375e22d5d30c045189ea5cc87ae35d83b46572c3bcc459690badee",
+      "rows": 2281,
+      "last_date": "2026-12-30",
+      "repaired_bars": 1126,
+      "median_last20_value_proxy": 335.935
     },
     "TRVL.MI": {
       "sha256": "c111010199f04a029952ab16bdbae2e38def068738f944ff7b7ccc9aa2eaf520",
@@ -1288,6 +1694,13 @@
       "repaired_bars": 459,
       "median_last20_value_proxy": 20040.5975
     },
+    "UNCA.MI": {
+      "sha256": "e037e94fa2149ac0331f543ba18a931148c65632c63da935d3644762cf32ac89",
+      "rows": 2281,
+      "last_date": "2026-12-30",
+      "repaired_bars": 931,
+      "median_last20_value_proxy": 0.0
+    },
     "USAUSW.MI": {
       "sha256": "7bfbdbb15d3530237b75e92c46d40b5a76b3695c6e42756611aa9e3375aec139",
       "rows": 2269,
@@ -1295,11 +1708,18 @@
       "repaired_bars": 863,
       "median_last20_value_proxy": 189827.2525
     },
+    "USCBC.MI": {
+      "sha256": "6915e1aafbaacfc5d289b9d97b3867b33f1921539a63d4641c630907cd611eb6",
+      "rows": 838,
+      "last_date": "2026-12-30",
+      "repaired_bars": 27,
+      "median_last20_value_proxy": 0.0
+    },
     "USPA.MI": {
       "sha256": "76aee935b873556c2619d687054ae2a8b9acc2113f795131252908d9e48ea176",
       "rows": 1628,
       "last_date": "2026-12-30",
-      "repaired_bars": 703,
+      "repaired_bars": 702,
       "median_last20_value_proxy": 25856.32
     },
     "V3AA.MI": {
@@ -1317,11 +1737,18 @@
       "median_last20_value_proxy": 495.62050000000005
     },
     "V3GF.MI": {
-      "sha256": "ce41e96da78226f87d626fe34fbccdb27863f55ecdda37372b30f090da2f36a9",
+      "sha256": "341af34dfe0424a5e658e6345b26eb893f5bc9ea8ea692bad304f353e5e48d14",
       "rows": 1423,
       "last_date": "2026-12-30",
       "repaired_bars": 419,
-      "median_last20_value_proxy": 106794.677
+      "median_last20_value_proxy": 118795.73449999999
+    },
+    "V3ML.MI": {
+      "sha256": "26f242f54ed7b4870353e0d95890b31983e1d0f074a5e9716090fb2d011b34e7",
+      "rows": 1054,
+      "last_date": "2026-12-30",
+      "repaired_bars": 329,
+      "median_last20_value_proxy": 0.0
     },
     "V3NA.MI": {
       "sha256": "8efa1c3c47427084bd8d3bec1dff06876a580cd81dbd90b90605cd7045cc9214",
@@ -1352,7 +1779,7 @@
       "median_last20_value_proxy": 367008.13
     },
     "VCEU.MI": {
-      "sha256": "e590ba294cc9c8b930055b5699c2d983f99f92417e0eff87655c76bbba2899e9",
+      "sha256": "35f9afe030844f604dda02d84886dcd8609a421dd1573df32f67df4145400f8f",
       "rows": 2206,
       "last_date": "2026-12-30",
       "repaired_bars": 702,
@@ -1379,11 +1806,18 @@
       "repaired_bars": 645,
       "median_last20_value_proxy": 3904.1715
     },
+    "VMIG.MI": {
+      "sha256": "6b294ccb1abf2848f43f3e2d732e7c25f2b71fa0a06a6120133f97b4327375f1",
+      "rows": 891,
+      "last_date": "2026-12-30",
+      "repaired_bars": 308,
+      "median_last20_value_proxy": 385.43
+    },
     "VOLT.MI": {
       "sha256": "ac070f0070a28b27c9a1ed02cb82b17826e9539e41f8e13700e84d2e25c8cb8d",
       "rows": 1738,
       "last_date": "2026-12-30",
-      "repaired_bars": 154,
+      "repaired_bars": 153,
       "median_last20_value_proxy": 24011.735
     },
     "VUKE.MI": {
@@ -1432,7 +1866,7 @@
       "sha256": "e5f23c49377532b38f797f507640b095c10197ef9307a8b9a3c9a3c35df51006",
       "rows": 2162,
       "last_date": "2026-12-30",
-      "repaired_bars": 238,
+      "repaired_bars": 237,
       "median_last20_value_proxy": 265765.18799999997
     },
     "XAXJ.MI": {
@@ -1448,6 +1882,13 @@
       "last_date": "2026-12-30",
       "repaired_bars": 417,
       "median_last20_value_proxy": 9119.325
+    },
+    "XBNK.MI": {
+      "sha256": "8de519bb347d50b6c885b12d42e63f098bfe4b0f40c2ab7403ce7ef67ff644d5",
+      "rows": 541,
+      "last_date": "2026-12-30",
+      "repaired_bars": 31,
+      "median_last20_value_proxy": 0.0
     },
     "XDAX.MI": {
       "sha256": "83680ad4b8a648e51e8ab9639167db6c0d527b07aea2389df9a6388990c48027",
@@ -1505,6 +1946,13 @@
       "repaired_bars": 584,
       "median_last20_value_proxy": 271395.88
     },
+    "XGII.MI": {
+      "sha256": "c74d483102223e8f1d58ad57b060f904743e0322076bcefdddf52acef17a5aad",
+      "rows": 2281,
+      "last_date": "2026-12-30",
+      "repaired_bars": 1001,
+      "median_last20_value_proxy": 375.58500000000004
+    },
     "XLBS.MI": {
       "sha256": "5a8a6ce324257cb64a3d6904bfbdd6c74400c48ae9cd07888c8d11eade1c4c4d",
       "rows": 2282,
@@ -1551,7 +1999,7 @@
       "sha256": "1e1a86345cbfe4d4810d1ec25ba2c1d486c856d9f19da77ff2a62b3fa05748ed",
       "rows": 2282,
       "last_date": "2026-12-30",
-      "repaired_bars": 634,
+      "repaired_bars": 633,
       "median_last20_value_proxy": 127075.025
     },
     "XLYS.MI": {
@@ -1617,6 +2065,13 @@
       "repaired_bars": 443,
       "median_last20_value_proxy": 43616.69
     },
+    "XZBU.MI": {
+      "sha256": "22ea9a8a2f7769cd919e6b44fee81e34438147c136ce8d5d2ce5a87575f8b50a",
+      "rows": 1574,
+      "last_date": "2026-12-30",
+      "repaired_bars": 502,
+      "median_last20_value_proxy": 0.0
+    },
     "XZE5.MI": {
       "sha256": "b4d8b8fe66973d20a8696ceb20ada1223d3f2fb27c94b3eaa399a50632637acf",
       "rows": 1556,
@@ -1624,93 +2079,39 @@
       "repaired_bars": 499,
       "median_last20_value_proxy": 32737.68
     },
+    "XZEG.MI": {
+      "sha256": "c639804165813c46053457ca452833331fb9459d0aaa107b5a2b9a465a22d690",
+      "rows": 1226,
+      "last_date": "2026-12-30",
+      "repaired_bars": 183,
+      "median_last20_value_proxy": 0.0
+    },
     "XZMU.MI": {
       "sha256": "dc87c3b4a89fab6cbfba925d296747c3decbb13b2ce697d93a6e45ba61e89e9b",
       "rows": 2134,
       "last_date": "2026-12-30",
-      "repaired_bars": 422,
+      "repaired_bars": 421,
       "median_last20_value_proxy": 348680.94
+    },
+    "YIJU.MI": {
+      "sha256": "aa30eeb7589bdad624a023ca0117438f7a324833b21c74c92aaf78112d317b17",
+      "rows": 322,
+      "last_date": "2026-12-30",
+      "repaired_bars": 67,
+      "median_last20_value_proxy": 141.94
     }
   },
   "excluded": {
-    "5OGE.MI": "stale or future series",
-    "A01U.MI": "stale or future series",
-    "ADLU.MI": "stale or future series",
-    "AIUU.MI": "stale or future series",
-    "ASRD.MI": "stale or future series",
-    "AWDE.MI": "stale or future series",
-    "BT27.MI": "stale or future series",
-    "CHIN.MI": "stale or future series",
-    "CHINE.MI": "stale or future series",
     "CHPX.MI": "insufficient warmup",
-    "CLIMA.MI": "stale or future series",
-    "CNEW.MI": "stale or future series",
-    "COOL.MI": "stale or future series",
-    "DHSF.MI": "stale or future series",
-    "DRGN.MI": "stale or future series",
-    "ECO.MI": "stale or future series",
-    "EGRO.MI": "stale or future series",
-    "EJAH.MI": "stale or future series",
-    "EJEGSS.MI": "stale or future series",
-    "ETFUSC.MI": "stale or future series",
-    "ETFUST.MI": "stale or future series",
-    "EUPA.MI": "stale or future series",
-    "EURO.MI": "stale or future series",
-    "FAMSFF.MI": "stale or future series",
-    "FEUI.MI": "stale or future series",
-    "FEUZ.MI": "stale or future series",
-    "FLUSA.MI": "stale or future series",
-    "FOHW.MI": "stale or future series",
-    "FUSU.MI": "stale or future series",
-    "GCLE.MI": "stale or future series",
-    "GENDEE.MI": "stale or future series",
-    "GEU7C.MI": "stale or future series",
-    "GIST.MI": "stale or future series",
-    "GRCTB.MI": "stale or future series",
-    "GREAL.MI": "stale or future series",
-    "GREIT.MI": "stale or future series",
-    "GSGR.MI": "stale or future series",
-    "GSLC.MI": "stale or future series",
-    "H10E.MI": "stale or future series",
-    "H13E.MI": "stale or future series",
-    "HECB.MI": "stale or future series",
-    "HGAE.MI": "stale or future series",
-    "HPNA.MI": "stale or future series",
-    "HSGE.MI": "stale or future series",
-    "HSWD.MI": "stale or future series",
-    "HYEM.MI": "stale or future series",
-    "IQEC.MI": "stale or future series",
-    "IQEE.MI": "stale or future series",
-    "ITPD.MI": "stale or future series",
-    "JMBA.MI": "stale or future series",
+    "HSTE.MI": "stale or future series",
     "KOID.MI": "insufficient warmup",
-    "METE.MI": "stale or future series",
     "MONEY.MI": "insufficient warmup",
-    "NFRA.MI": "stale or future series",
-    "NTSG.MI": "stale or future series",
-    "OG35.MI": "stale or future series",
-    "PAACE.MI": "stale or future series",
-    "REEU.MI": "stale or future series",
-    "RIEM.MI": "stale or future series",
-    "SCAR.MI": "stale or future series",
-    "SDJE50.MI": "stale or future series",
-    "SRIUC.MI": "stale or future series",
-    "STRX.MI": "stale or future series",
-    "TFRN.MI": "stale or future series",
-    "TRS3.MI": "stale or future series",
-    "UNCA.MI": "stale or future series",
-    "USCBC.MI": "stale or future series",
-    "V3ML.MI": "stale or future series",
-    "VMIG.MI": "stale or future series",
+    "NFRA.MI": "insufficient warmup",
+    "PAACE.MI": "insufficient warmup",
     "WEWEU.MI": "insufficient warmup",
-    "XBNK.MI": "stale or future series",
-    "XGII.MI": "stale or future series",
-    "XZBU.MI": "stale or future series",
-    "XZEG.MI": "stale or future series",
     "YICAU.MI": "insufficient warmup",
-    "YIE10.MI": "stale or future series",
-    "YIJU.MI": "stale or future series",
-    "YIWSU.MI": "stale or future series"
+    "YIE10.MI": "insufficient warmup",
+    "YIWSU.MI": "insufficient warmup"
   },
   "source_session": "2026-12-30"
 }
