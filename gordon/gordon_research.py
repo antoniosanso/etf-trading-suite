@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Read-only EOD research and shadow trading; no broker or AI dependency."""
-import argparse, csv, hashlib, json, math
-from datetime import date, datetime, timezone
+import argparse, csv, hashlib, json, math, subprocess
+from datetime import date, datetime, time, timedelta, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -110,32 +111,185 @@ def get_data(root, ticker, meta, qrow, ref, now):
     if len(d)<300: raise ValueError("insufficient warmup")
     return d.set_index("Date"), hashlib.sha256(raw).hexdigest()
 
-def paper_step(d, prior, session, observed_at):
-    """Only fills a previously logged target on the next observed later session.
-    Never backfills missing runs or rewrites accumulated paper fills."""
-    target=bool(signal(d.Close,PAPER_RULE).iloc[-1])
-    if not prior or "observed_session" not in prior:
-        if session<"2026-12-29":
-            return {"status":"WAITING_FOR_FIRST_SIGNAL","equity_eur":CAPITAL,"fills":[]}
-        return {"status":"PENDING_NEXT_SESSION","observed_session":session,"observed_at":observed_at,
-                "pending_target":target,"cash_eur":CAPITAL,"position_units":0,"equity_eur":CAPITAL,"fills":[]}
-    old=prior["observed_session"]
-    if session==old: return prior
-    fresh=d.index[d.index>pd.Timestamp(old)]
-    # An actual prior observation must pre-date the next session. Skip missed sessions.
-    if (session<old or len(fresh)!=1 or session<PAPER_START
-        or not prior.get("observed_at") or prior["observed_at"][:10]>=session):
-        return {**prior,"status":"BLOCKED_GAP_OR_LATE_SIGNAL"}
-    cash=float(prior["cash_eur"]); qty=int(prior["position_units"]); fills=list(prior["fills"])
-    fee,drag=COSTS["base"]; op=float(d.loc[fresh[0],"Open"]); close=float(d.loc[fresh[0],"Close"])
-    if prior["pending_target"] and not qty:
-        px=op*(1+drag); qty=max(0,math.floor((cash-fee)/px))
-        if qty:
-            cash-=qty*px+fee; fills.append({"date":session,"signal_date":old,"side":"BUY","qty":qty,"fill":round(px,6)})
-    elif not prior["pending_target"] and qty:
-        px=op*(1-drag); cash+=qty*px-fee; fills.append({"date":session,"signal_date":old,"side":"SELL","qty":qty,"fill":round(px,6)}); qty=0
-    return {"status":"SHADOW_ONLY","observed_session":session,"observed_at":observed_at,
-            "pending_target":target,"cash_eur":cash,"position_units":qty,"equity_eur":cash+qty*close,"fills":fills}
+# WM-FIX-001: calendar for the three frozen .MI paper sleeves ONLY.
+# Official Borsa Italiana 2026/2027 trading calendars and ETFplus trading hours.
+# 2027 year-end shortened sessions not yet specified: fail closed from 24 Dec.
+ROME = ZoneInfo("Europe/Rome")
+CLOSED = {"2026-12-24","2026-12-25","2026-12-31","2027-01-01",
+          "2027-03-26","2027-03-29"}
+MIN_MEDIAN_VALUE = 1_000_000.0  # full EUR10k sleeve <= 1% of lagged median daily value
+MAX_PARTICIPATION = .01
+
+def market_day(day):
+    if not date(2026,11,1) <= day <= date(2027,12,23):
+        raise ValueError("unverified ETFplus calendar date")
+    return day.weekday()<5 and day.isoformat() not in CLOSED
+
+def adjacent_session(day, direction):
+    for _ in range(10):
+        day += timedelta(days=direction)
+        if market_day(day): return day
+    raise ValueError("calendar unavailable")
+
+def session_time(day, hour, minute):
+    if not market_day(day): raise ValueError("not a market session")
+    return datetime.combine(day, time(hour,minute), ROME)
+
+def aware_timestamp(value):
+    dt=datetime.fromisoformat(value.replace("Z","+00:00"))
+    if dt.tzinfo is None or dt.utcoffset() is None: raise ValueError("naive timestamp")
+    return dt.astimezone(timezone.utc)
+
+def liquidity_at_signal(d, session):
+    # Exactly 20 consecutive exchange sessions through signal close, no fill-bar volume.
+    try:
+        day=date.fromisoformat(session); expected=[day]
+        for _ in range(19): expected.append(adjacent_session(expected[-1],-1))
+        w=d.loc[:pd.Timestamp(day)].tail(20)
+        if list(w.index.date)!=list(reversed(expected)):
+            missing=sorted(set(expected)-set(w.index.date))
+            return {"session":session,"median20_eur":None,"eligible":False,
+                    "reason":"missing/extra exchange sessions","missing_sessions":[x.isoformat() for x in missing]}
+        close=pd.to_numeric(w.Close,errors="raise").to_numpy(float)
+        volume=pd.to_numeric(w.Volume,errors="raise").to_numpy(float)
+        values=close*volume
+        if not np.isfinite(values).all() or (close<=0).any() or (volume<=0).any(): raise ValueError("missing/zero/invalid volume or price")
+        median=float(np.median(values))
+        return {"session":session,"median20_eur":median,"eligible":median>=MIN_MEDIAN_VALUE}
+    except (ValueError,TypeError,KeyError,AttributeError,OverflowError) as exc:
+        return {"session":session,"median20_eur":None,"eligible":False,"reason":str(exc)}
+
+# WM-FIX-001, verified exchange recovery. Apply ONLY to the shadow input.
+# Original validated CSV and historical research remain untouched. Compare adjacent
+# native bars before filling the one explicitly verified session. A conflicting
+# provider revision blocks that paper sleeve rather than silently overriding it.
+RECOVERY_DATE = "2026-12-18"
+RECOVERY_OBSERVED_UTC = "2027-01-02T11:07:11.707203+00:00"
+RECOVERY_ROWS = {
+    "AGGH.MI": ("IE00BDBRDM35", (4.9055,4.9065,4.902,4.9055,189045),
+                (4.9115,4.9145,4.90,4.9075,121975), (4.908,4.908,4.8945,4.8975,333310)),
+    "SEME.MI": ("IE000I8KRLL9", (14.884,15.164,14.868,15.164,95714),
+                (14.592,15.166,14.582,15.126,306442), (15.412,15.442,14.962,14.998,216558)),
+    "SWDA.MI": ("IE00B4L5Y983", (127.76,130.16,127.66,130.16,89024),
+                (125.89,127.70,125.89,127.70,43651), (130.78,130.90,130.22,130.57,134765)),
+}
+RECOVERY_FIELDS = ["Open", "High", "Low", "Close", "Volume"]
+
+def paper_history(d, ticker, generated_at):
+    # ETFplus Milan EUR, Non-Adjusted; raw prices and share count, not turnover.
+    isin, row, before, after = RECOVERY_ROWS[ticker]
+    source = f"https://live.euronext.com/en/popout-page/getHistoricalPrice/{isin}-ETFP"
+    def consistent(day, expected):
+        if pd.Timestamp(day) not in d.index: return False
+        vals = d.loc[pd.Timestamp(day), RECOVERY_FIELDS].to_numpy(float)
+        # Legacy AGGH source is rounded to 3 decimals; other verified bars exact.
+        tol = .000501 if ticker == "AGGH.MI" else .000001
+        return bool(np.isfinite(vals).all() and np.all(np.abs(vals[:4]-np.array(expected[:4]))<=tol)
+                    and vals[4]==expected[4])
+    if not (consistent("2026-12-17", before) and consistent("2026-12-21", after)):
+        raise ValueError("official recovery: adjacent session mismatch")
+    info={"date":RECOVERY_DATE,"source":source,"isin":isin,"exchange":"ETFP Milan","currency":"EUR",
+          "adjusted":False,"verified_at":RECOVERY_OBSERVED_UTC,"official_ohlcv":dict(zip(RECOVERY_FIELDS,row))}
+    if pd.Timestamp(RECOVERY_DATE) in d.index:
+        if not consistent(RECOVERY_DATE,row): raise ValueError("official recovery: native session conflict")
+        return d, generated_at, {**info,"action":"NATIVE_VERIFIED"}
+    insert=pd.DataFrame([{"Ticker":ticker,**dict(zip(RECOVERY_FIELDS,row))}],index=pd.DatetimeIndex([RECOVERY_DATE],name=d.index.name))
+    corrected=pd.concat([d,insert]).sort_index()
+    if not corrected.index.is_unique or len(corrected)!=len(d)+1: raise ValueError("official recovery: duplicate session")
+    generation=max(aware_timestamp(generated_at), aware_timestamp(RECOVERY_OBSERVED_UTC)).isoformat()
+    return corrected,generation,{**info,"action":"PAPER_ONLY_INSERT"}
+
+def verified_previous_commit(path):
+    # Local checkout only: exact bytes in HEAD and committer timestamp.
+    # This is not a trusted external clock; successful workflow publication is
+    # still required before interpreting prospective performance.
+    if not path: return None
+    try:
+        p=Path(path).resolve()
+        root=Path(subprocess.check_output(["git","-C",str(p.parent),"rev-parse","--show-toplevel"],
+                                        stderr=subprocess.DEVNULL,text=True).strip())
+        rel=p.relative_to(root).as_posix()
+        if subprocess.check_output(["git","-C",str(root),"show","HEAD:"+rel],
+                                   stderr=subprocess.DEVNULL)!=p.read_bytes(): return None
+        return subprocess.check_output(["git","-C",str(root),"log","-1","--format=%cI","HEAD","--",rel],
+                                       stderr=subprocess.DEVNULL,text=True).strip() or None
+    except (OSError,ValueError,subprocess.CalledProcessError): return None
+
+def paper_step(d, prior, session, observed_at, data_generated_at=None, prior_committed_at=None):
+    """ETFplus shadow-only. Expired/legacy targets never backfill; preserve ledger."""
+    prior=prior or {}
+    def blocked(reason):
+        return {**prior,"status":reason}
+    try:
+        day=date.fromisoformat(session); observation=aware_timestamp(observed_at)
+        generated=aware_timestamp(data_generated_at)
+        # 17:40 after close auction; 09:04 earliest execution at next opening.
+        if (d.empty or d.index[-1]!=pd.Timestamp(day) or d.index.has_duplicates
+            or not d.index.is_monotonic_increasing or not market_day(day)
+            or not session_time(day,17,40)<=generated<=observation
+            or observation>=session_time(adjacent_session(day,1),9,4)):
+            return blocked("BLOCKED_MISSING_OR_STALE")
+        if not np.isfinite(float(d.Close.iloc[-1])) or float(d.Close.iloc[-1])<=0:
+            return blocked("BLOCKED_MISSING_OR_STALE")
+    except (ValueError,TypeError,AttributeError,KeyError,OverflowError):
+        return blocked("BLOCKED_MISSING_OR_STALE")
+
+    old=prior.get("observed_session")
+    if old and session==old: return prior  # same session never rewrites signal or fills
+    if old and session<old: return blocked("BLOCKED_MISSING_OR_STALE")
+    if not old and session<"2026-12-29": return {"status":"WAITING_FOR_FIRST_SIGNAL","equity_eur":CAPITAL,"fills":[]}
+    cash=float(prior.get("cash_eur",CAPITAL)); qty=int(prior.get("position_units",0))
+    fills=list(prior.get("fills",[])); missed=list(prior.get("missed_signals",[]))
+    current_liquidity=liquidity_at_signal(d,session)
+    status="PENDING_NEXT_SESSION"
+    if old:
+        reason=None
+        try:
+            old_day=date.fromisoformat(old); logged=aware_timestamp(prior["observed_at"])
+            generated_old=aware_timestamp(prior["data_generated_at"])
+            persisted=aware_timestamp(prior_committed_at)
+            fresh=d.index[d.index>pd.Timestamp(old)]
+            if (prior.get("status","").startswith("BLOCKED") or len(fresh)!=1
+                or adjacent_session(old_day,1)!=day or session<PAPER_START
+                or not session_time(old_day,17,40)<=generated_old<=logged<=persisted<session_time(day,9,4)
+                or logged>=observation):
+                reason="gap, expired/blocked or late signal"
+        except (ValueError,TypeError,KeyError,AttributeError):
+            reason="missing or invalid prior provenance (legacy)"
+        if not reason:
+            fee,drag=COSTS["base"]
+            op=float(d.Open.iloc[-1])
+            buy=bool(prior["pending_target"]) and not qty
+            sell=not bool(prior["pending_target"]) and qty>0
+            status="SHADOW_ONLY"
+            if buy or sell:
+                lq=prior.get("liquidity_at_signal",{})
+                median=lq.get("median20_eur")
+                valid=(lq.get("session")==old and lq.get("eligible") is True
+                       and isinstance(median,(int,float)) and math.isfinite(median)
+                       and median>=MIN_MEDIAN_VALUE)
+                if not math.isfinite(op) or op<=0:
+                    reason="invalid opening price"
+                elif not valid:
+                    reason="liquidity unknown or insufficient at signal"
+                else:
+                    px=op*(1+drag if buy else 1-drag)
+                    units=max(0,math.floor((cash-fee)/px)) if buy else qty
+                    if units*px>median*MAX_PARTICIPATION:
+                        reason="participation cap exceeded; no resize or fill"
+                    elif units:
+                        cash+=(-units*px-fee if buy else units*px-fee)
+                        qty=units if buy else 0
+                        fills.append({"date":session,"signal_date":old,"side":"BUY" if buy else "SELL",
+                                      "qty":units,"fill":round(px,6)})
+        if reason:
+            missed.append({"signal_session":old,"signal_observed_at":prior.get("observed_at"),
+                           "noticed_at":observed_at,"reason":reason})
+            status="REARMED_NO_BACKFILL"
+    return {"status":status,"observed_session":session,"observed_at":observed_at,
+            "data_generated_at":data_generated_at,"pending_target":bool(signal(d.Close,PAPER_RULE).iloc[-1]),
+            "liquidity_at_signal":current_liquidity,"cash_eur":cash,"position_units":qty,
+            "equity_eur":cash+qty*float(d.Close.iloc[-1]),"fills":fills,"missed_signals":missed}
 
 def main():
     p=argparse.ArgumentParser()
@@ -156,6 +310,7 @@ def main():
     previous=load_json(args.previous) if args.previous and Path(args.previous).exists() else {}
     if previous.get("scope")!="full_universe": previous={}
     observed_at=datetime.now(timezone.utc).isoformat()
+    prior_committed_at=verified_previous_commit(args.previous)
     requested=args.tickers or sorted(valid); rows=[]; excluded={}; audited={}; paper={}
     for ticker in requested:
         try: d, digest=get_data(root,ticker,metas[ticker],valid[ticker],ref,now)
@@ -163,7 +318,15 @@ def main():
         audited[ticker]={"sha256":digest,"rows":len(d),"last_date":ref,"repaired_bars":valid[ticker]["ohlc_repaired_rows"],
                          "median_last20_value_proxy":float((d.Close*d.Volume).tail(20).median())}
         if ticker in PAPER_TICKERS:
-            paper[ticker]=paper_step(d, previous.get("paper",{}).get(ticker), ref, observed_at)
+            prior=previous.get("paper",{}).get(ticker) or {}
+            try:
+                paper_d,paper_generation,recovery=paper_history(d,ticker,quality["generated_utc"])
+                audited[ticker]["paper_official_recovery"]=recovery
+                audited[ticker]["paper_liquidity_gate"]=liquidity_at_signal(paper_d,ref)
+                paper[ticker]=paper_step(paper_d,prior,ref,observed_at,paper_generation,prior_committed_at)
+            except (ValueError,TypeError,KeyError) as exc:
+                paper[ticker]={**prior,"status":"BLOCKED_PAPER_SOURCE_CONFLICT","reason":str(exc)}
+                audited[ticker]["paper_official_recovery"]={"action":"BLOCKED","reason":str(exc)}
         targets={r["id"]:signal(d.Close,r) for r in rules}
         for window,start,end in WINDOWS:
             before=(d.index<pd.Timestamp(start)).sum()
