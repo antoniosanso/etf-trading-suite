@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T00:56:29.207697+00:00",
+  "generated_at": "2027-01-02T11:27:57.979235+00:00",
   "as_of": "2027-01-02",
   "data_generated_at": "2027-01-01T22:25:13.211553+00:00",
   "session": "2026-12-30",
@@ -14,34 +14,76 @@
   "valid_rows": 490548,
   "paper": {
     "AGGH.MI": {
-      "status": "BLOCKED_GAP_OR_LATE_SIGNAL",
-      "observed_session": "2026-12-29",
-      "observed_at": "2026-12-30T00:58:19.802399+00:00",
+      "status": "REARMED_NO_BACKFILL",
+      "observed_session": "2026-12-30",
+      "observed_at": "2027-01-02T11:27:48.382438+00:00",
+      "data_generated_at": "2027-01-02T11:07:11.707203+00:00",
       "pending_target": false,
+      "liquidity_at_signal": {
+        "session": "2026-12-30",
+        "median20_eur": 974709.4005,
+        "eligible": false
+      },
       "cash_eur": 10000.0,
       "position_units": 0,
       "equity_eur": 10000.0,
-      "fills": []
+      "fills": [],
+      "missed_signals": [
+        {
+          "signal_session": "2026-12-29",
+          "signal_observed_at": "2026-12-30T00:58:19.802399+00:00",
+          "noticed_at": "2027-01-02T11:27:48.382438+00:00",
+          "reason": "missing or invalid prior provenance (legacy)"
+        }
+      ]
     },
     "SEME.MI": {
-      "status": "BLOCKED_GAP_OR_LATE_SIGNAL",
-      "observed_session": "2026-12-29",
-      "observed_at": "2026-12-30T00:58:19.802399+00:00",
+      "status": "REARMED_NO_BACKFILL",
+      "observed_session": "2026-12-30",
+      "observed_at": "2027-01-02T11:27:48.382438+00:00",
+      "data_generated_at": "2027-01-02T11:07:11.707203+00:00",
       "pending_target": false,
+      "liquidity_at_signal": {
+        "session": "2026-12-30",
+        "median20_eur": 1473652.17,
+        "eligible": true
+      },
       "cash_eur": 10000.0,
       "position_units": 0,
       "equity_eur": 10000.0,
-      "fills": []
+      "fills": [],
+      "missed_signals": [
+        {
+          "signal_session": "2026-12-29",
+          "signal_observed_at": "2026-12-30T00:58:19.802399+00:00",
+          "noticed_at": "2027-01-02T11:27:48.382438+00:00",
+          "reason": "missing or invalid prior provenance (legacy)"
+        }
+      ]
     },
     "SWDA.MI": {
-      "status": "BLOCKED_GAP_OR_LATE_SIGNAL",
-      "observed_session": "2026-12-29",
-      "observed_at": "2026-12-30T00:58:19.802399+00:00",
+      "status": "REARMED_NO_BACKFILL",
+      "observed_session": "2026-12-30",
+      "observed_at": "2027-01-02T11:27:48.382438+00:00",
+      "data_generated_at": "2027-01-02T11:07:11.707203+00:00",
       "pending_target": true,
+      "liquidity_at_signal": {
+        "session": "2026-12-30",
+        "median20_eur": 10372834.2,
+        "eligible": true
+      },
       "cash_eur": 10000.0,
       "position_units": 0,
       "equity_eur": 10000.0,
-      "fills": []
+      "fills": [],
+      "missed_signals": [
+        {
+          "signal_session": "2026-12-29",
+          "signal_observed_at": "2026-12-30T00:58:19.802399+00:00",
+          "noticed_at": "2027-01-02T11:27:48.382438+00:00",
+          "reason": "missing or invalid prior provenance (legacy)"
+        }
+      ]
     }
   },
   "aggregates": [

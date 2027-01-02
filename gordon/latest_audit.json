@@ -68,7 +68,29 @@
       "rows": 1917,
       "last_date": "2026-12-30",
       "repaired_bars": 47,
-      "median_last20_value_proxy": 974709.4005
+      "median_last20_value_proxy": 974709.4005,
+      "paper_official_recovery": {
+        "date": "2026-12-18",
+        "source": "https://live.euronext.com/en/popout-page/getHistoricalPrice/IE00BDBRDM35-ETFP",
+        "isin": "IE00BDBRDM35",
+        "exchange": "ETFP Milan",
+        "currency": "EUR",
+        "adjusted": false,
+        "verified_at": "2027-01-02T11:07:11.707203+00:00",
+        "official_ohlcv": {
+          "Open": 4.9055,
+          "High": 4.9065,
+          "Low": 4.902,
+          "Close": 4.9055,
+          "Volume": 189045
+        },
+        "action": "PAPER_ONLY_INSERT"
+      },
+      "paper_liquidity_gate": {
+        "session": "2026-12-30",
+        "median20_eur": 974709.4005,
+        "eligible": false
+      }
     },
     "AHYE.MI": {
       "sha256": "976851a9761f826e8b9201e92b37dd8b3a96aa92fb7ef2985fe6c2c7fe961766",
@@ -1496,7 +1518,29 @@
       "rows": 1279,
       "last_date": "2026-12-30",
       "repaired_bars": 141,
-      "median_last20_value_proxy": 1549438.5420000001
+      "median_last20_value_proxy": 1549438.5420000001,
+      "paper_official_recovery": {
+        "date": "2026-12-18",
+        "source": "https://live.euronext.com/en/popout-page/getHistoricalPrice/IE000I8KRLL9-ETFP",
+        "isin": "IE000I8KRLL9",
+        "exchange": "ETFP Milan",
+        "currency": "EUR",
+        "adjusted": false,
+        "verified_at": "2027-01-02T11:07:11.707203+00:00",
+        "official_ohlcv": {
+          "Open": 14.884,
+          "High": 15.164,
+          "Low": 14.868,
+          "Close": 15.164,
+          "Volume": 95714
+        },
+        "action": "PAPER_ONLY_INSERT"
+      },
+      "paper_liquidity_gate": {
+        "session": "2026-12-30",
+        "median20_eur": 1473652.17,
+        "eligible": true
+      }
     },
     "SEUC.MI": {
       "sha256": "2a6bdc010913125293cbc11c3206bddec4b9d9a19d8f6a92d141141a059a7f7a",
@@ -1622,7 +1666,29 @@
       "rows": 2281,
       "last_date": "2026-12-30",
       "repaired_bars": 3,
-      "median_last20_value_proxy": 10372834.2
+      "median_last20_value_proxy": 10372834.2,
+      "paper_official_recovery": {
+        "date": "2026-12-18",
+        "source": "https://live.euronext.com/en/popout-page/getHistoricalPrice/IE00B4L5Y983-ETFP",
+        "isin": "IE00B4L5Y983",
+        "exchange": "ETFP Milan",
+        "currency": "EUR",
+        "adjusted": false,
+        "verified_at": "2027-01-02T11:07:11.707203+00:00",
+        "official_ohlcv": {
+          "Open": 127.76,
+          "High": 130.16,
+          "Low": 127.66,
+          "Close": 130.16,
+          "Volume": 89024
+        },
+        "action": "PAPER_ONLY_INSERT"
+      },
+      "paper_liquidity_gate": {
+        "session": "2026-12-30",
+        "median20_eur": 10372834.2,
+        "eligible": true
+      }
     },
     "TAEH.MI": {
       "sha256": "369db5f97ec6a66ac89251775293da8d9232632fe29ccb02f31f13020d5257d6",
